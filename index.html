@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>TaskFlow | Gerenciador de Tarefas</title>
+
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+
+  <body>
+    <header>
+      <h1>TaskFlow</h1>
+      <p>Organize suas tarefas. Simplifique sua rotina.</p>
+    </header>
+
+    <main>
+      <section class="task-container">
+        <h2>Minhas tarefas</h2>
+
+        <form id="task-form">
+          <label for="task-input">Nome da tarefa</label>
+          <input
+            type="text"
+            id="task-input"
+            placeholder="Digite uma nova tarefa..."
+            autocomplete="off"
+            required
+          />
+
+          <label for="task-date">Prazo da tarefa</label>
+          <input type="date" id="task-date" />
+
+          <button type="submit">Adicionar</button>
+        </form>
+
+        <div class="search-container">
+          <label for="search-input">Pesquisar tarefas</label>
+
+          <input
+            type="text"
+            id="search-input"
+            placeholder="Digite para pesquisar..."
+            aria-label="Pesquisar tarefas"
+          />
+        </div>
+        <!-- Filtros de tarefas -->
+        <div class="filters" role="group" aria-label="Filtrar tarefas">
+          <button type="button" data-filter="all" aria-pressed="true">
+            Todas
+          </button>
+
+          <button type="button" data-filter="pending" aria-pressed="false">
+            Pendentes
+          </button>
+
+          <button type="button" data-filter="completed" aria-pressed="false">
+            Concluídas
+          </button>
+        </div>
+
+        <ul id="task-list" aria-label="Lista de tarefas">
+          <!-- As tarefas aparecerão aqui -->
+        </ul>
+
+        <p id="task-counter">Nenhuma tarefa cadastrada.</p>
+        <div
+          id="live-region"
+          class="sr-only"
+          role="status"
+          aria-live="polite"
+          aria-atomic="true"
+        ></div>
+      </section>
+    </main>
+
+    <footer>
+      <p>Desenvolvido por Taylor Nikollas © 2026</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
